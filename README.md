@@ -1,5 +1,3 @@
----
-
 ## 🚀 Setup Awal
 
 **Konfigurasi identitas**
